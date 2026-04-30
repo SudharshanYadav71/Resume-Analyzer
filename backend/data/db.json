@@ -1,0 +1,1963 @@
+{
+  "users": [
+    {
+      "id": "298adcc0-8e4c-4044-b4db-00116676d0d5",
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "TestPass123!",
+      "createdAt": "2026-04-26T11:37:40.913Z"
+    },
+    {
+      "id": "e682cd50-2bb7-4787-81cd-650396658267",
+      "name": "Test User",
+      "email": "test@test.com",
+      "password": "$2b$12$e18uskEmsfcmcwvBM86WDOuTPpqlUdKnF4h1EH6Q5NSvCTacRdx8K",
+      "createdAt": "2026-04-29T12:52:34.724Z"
+    },
+    {
+      "id": "783e40a0-d6bf-41e4-bd4e-c69d03cf2f63",
+      "name": "Test User",
+      "email": "tester@demo.com",
+      "password": "$2b$12$WNIowW9PBHdIUGlXXBq9ouOpP6tKEMlEkDbRuDgQ/y0f6k2Pp8kiK",
+      "createdAt": "2026-04-30T12:05:18.803Z"
+    }
+  ],
+  "resumes": [
+    {
+      "id": "32e9b6e2-dbd6-46a8-b742-83ddc2d58fba",
+      "fileName": "Sudharshan_Gorla_ATS_FullPage.pdf",
+      "storedFileName": "7031d790df140ceedd0891f89e0faa8a",
+      "mimetype": "application/pdf",
+      "uploadDate": "2026-04-30T12:49:44.222Z",
+      "atsScore": 58,
+      "status": "completed",
+      "analysis": {
+        "score": 58,
+        "accuracy": 52,
+        "precision": 47,
+        "recall": 39,
+        "f1Score": 43,
+        "categoryScores": {
+          "keywordMatch": 50,
+          "formatting": 74,
+          "workExperience": 59,
+          "skillsAlignment": 54,
+          "summaryBranding": 50,
+          "educationMatch": 70
+        },
+        "keywords": [
+          "Python",
+          "Java",
+          "Git",
+          "Rest Api",
+          "Sql",
+          "Linux"
+        ],
+        "missing": [
+          "Algorithms",
+          "Data Structures",
+          "Agile",
+          "Code Review",
+          "Testing",
+          "Microservices",
+          "Docker",
+          "Ci/cd"
+        ],
+        "quickFixes": [
+          "Add these missing keywords to your Skills section: Algorithms, Data structures, Agile",
+          "Quantify every achievement — add numbers, %, $ to bullet points",
+          "Add a dedicated Skills section listing all technical tools explicitly",
+          "Rewrite your summary using job-title keywords from target JDs",
+          "Use strong action verbs: Led, Architected, Optimized, Delivered, Reduced",
+          "Add GitHub profile link and LinkedIn URL in the contact section"
+        ],
+        "sections": {
+          "contact": {
+            "score": 72,
+            "feedback": "Add LinkedIn URL and GitHub profile link for completeness."
+          },
+          "experience": {
+            "score": 58,
+            "feedback": "Quantify achievements — add team size, revenue impact, performance gains."
+          },
+          "education": {
+            "score": 68,
+            "feedback": "Education section is adequate; add graduation year if missing."
+          },
+          "skills": {
+            "score": 50,
+            "feedback": "Add missing skills: algorithms, data structures, agile."
+          },
+          "formatting": {
+            "score": 66,
+            "feedback": "Avoid tables/columns — use simple bullet points and standard section headings."
+          }
+        },
+        "summary": "ATS Score: 58/100 for Software Professional. Found 6 matching keywords from a pool of 15. Precision 47/100 — listed skills are relevant. Recall 39/100 — 9 important Software Professional keywords missing. F1 Score 43/100. Priority: add algorithms, data structures, agile to immediately boost recall.",
+        "detectedRole": "Software Professional",
+        "experienceYears": 1,
+        "topStrengths": [
+          "6 recognized keywords found in resume",
+          "Work history follows reverse chronological order",
+          "Education section is complete"
+        ],
+        "missingSkillDetails": [
+          {
+            "skill": "Algorithms",
+            "importance": "high",
+            "reason": "Important skill for modern high-priority roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Data Structures",
+            "importance": "high",
+            "reason": "Important skill for modern high-priority roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Agile",
+            "importance": "high",
+            "reason": "Important skill for modern high-priority roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Code Review",
+            "importance": "medium",
+            "reason": "Important skill for modern medium-priority roles.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Testing",
+            "importance": "medium",
+            "reason": "Important skill for modern medium-priority roles.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Microservices",
+            "importance": "medium",
+            "reason": "Important skill for modern medium-priority roles.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Docker",
+            "importance": "low",
+            "reason": "Expected in 80%+ of software engineering JDs.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Ci/cd",
+            "importance": "low",
+            "reason": "DevOps practices increasingly required for all devs.",
+            "suggestedPlacement": "Experience"
+          }
+        ],
+        "formattingIssues": [],
+        "optimizedSummary": "Results-driven Software Engineer with 1+ years of experience in Python, Java, Git. Proven track record delivering high-impact features, optimizing system performance, and collaborating in Agile environments. Seeking to leverage expertise in REST APIs and CI/CD pipelines to drive engineering excellence.",
+        "keywordComparison": [
+          {
+            "keyword": "Python",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "Java",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Git",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Rest Api",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Algorithms",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Data Structures",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Agile",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Code Review",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Testing",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Microservices",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Docker",
+            "found": false,
+            "importance": "high"
+          },
+          {
+            "keyword": "Sql",
+            "found": true,
+            "importance": "medium"
+          }
+        ],
+        "rating": "Average",
+        "ratingReason": "Score of 58/100 — 6 of 15 keywords found (40% coverage). Significant missing keywords — add cloud and DevOps skills."
+      },
+      "resumeTextSnippet": "SUDHARSHAN GORLA  Kadapa, Andhra Pradesh, India | sudharshanyadav753@gmail.com | +91 7386409216  LinkedIn | GitHub  PROFESSIONAL SUMMARY  Results-driven Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning with hands-on experience in Python development, machine learning model building, cloud platforms, and full-stack web applications. Seeking internship opportunities in Python Development, AI/ML, Data Analytics, Cloud Support, or Software Engineering.  TECHNICAL SKILLS  Programming: Python, JavaScript, SQL | AI/ML: TensorFlow, Keras, Deep Learning, Computer Vision | Data Analytics: NumPy, Pandas, Matplotlib, Power BI | Web: Flask, Next.js, HTML5, CSS3, REST APIs | Cloud: Azure, AWS | Tools: Git, GitHub, Linux, OpenCV  PROJECT EXPERIENCE  OsteoAI - AI-Based Osteoporosis Detection System  • Developed an AI-powered osteoporosis detection solution using MobileNetV2 on medical X-ray datasets. • Improved prediction performance through preprocessing, augmentation, and tuning. • Achieved ~70% validation accuracy. • Integrated Grad-CAM explainability for model transparency. • Built full-stack web app for real-time image upload and prediction.  View Source Code  CLOUD EXPERIENCE  • Created and managed virtual machines using Microsoft Azure and AWS. • Practiced storage services, networking basics, and deployment workflows.  EDUCATION  B.Tech in Computer Science Engineering (Artificial Intelligence & Machine Learning) Chaitanya Bharathi Institute of Technology, Kadapa | 2023 - 2027 | CGPA: 7.34  CERTIFICATIONS  Python Programming | Azure Fundamentals | SQL / Data Analytics (if available)  TARGET ROLES  Python Developer Intern | AI/ML Intern | Data Analyst Intern | Cloud Support Intern | Software Engineer Intern"
+    },
+    {
+      "id": "52e003eb-580a-4350-9c13-92b9acb3fe46",
+      "fileName": "test-resume.txt",
+      "storedFileName": "f0e539b2fa1980ab5f450f8c991cc011",
+      "mimetype": "text/plain",
+      "uploadDate": "2026-04-30T12:48:18.909Z",
+      "atsScore": 58,
+      "status": "completed",
+      "analysis": {
+        "score": 58,
+        "accuracy": 52,
+        "precision": 47,
+        "recall": 39,
+        "f1Score": 43,
+        "categoryScores": {
+          "keywordMatch": 50,
+          "formatting": 74,
+          "workExperience": 59,
+          "skillsAlignment": 54,
+          "summaryBranding": 50,
+          "educationMatch": 70
+        },
+        "keywords": [
+          "React",
+          "Typescript",
+          "Next.js",
+          "Tailwind",
+          "Css",
+          "Html"
+        ],
+        "missing": [
+          "Vue",
+          "Angular",
+          "Webpack",
+          "Redux",
+          "Figma",
+          "Jest",
+          "Storybook",
+          "Accessibility"
+        ],
+        "quickFixes": [
+          "Add these missing keywords to your Skills section: Vue, Angular, Webpack",
+          "Quantify every achievement — add numbers, %, $ to bullet points",
+          "Add a dedicated Skills section listing all technical tools explicitly",
+          "Rewrite your summary using job-title keywords from target JDs",
+          "Use strong action verbs: Led, Architected, Optimized, Delivered, Reduced",
+          "Add GitHub profile link and LinkedIn URL in the contact section"
+        ],
+        "sections": {
+          "contact": {
+            "score": 72,
+            "feedback": "Add LinkedIn URL and GitHub profile link for completeness."
+          },
+          "experience": {
+            "score": 58,
+            "feedback": "Quantify achievements — add team size, revenue impact, performance gains."
+          },
+          "education": {
+            "score": 68,
+            "feedback": "Education section is adequate; add graduation year if missing."
+          },
+          "skills": {
+            "score": 50,
+            "feedback": "Add missing skills: vue, angular, webpack."
+          },
+          "formatting": {
+            "score": 66,
+            "feedback": "Avoid tables/columns — use simple bullet points and standard section headings."
+          }
+        },
+        "summary": "ATS Score: 58/100 for Frontend Developer. Found 6 matching keywords from a pool of 15. Precision 47/100 — listed skills are relevant. Recall 39/100 — 9 important Frontend Developer keywords missing. F1 Score 43/100. Priority: add vue, angular, webpack to immediately boost recall.",
+        "detectedRole": "Frontend Developer",
+        "experienceYears": 1,
+        "topStrengths": [
+          "6 recognized keywords found in resume",
+          "Work history follows reverse chronological order",
+          "Education section is complete"
+        ],
+        "missingSkillDetails": [
+          {
+            "skill": "Vue",
+            "importance": "high",
+            "reason": "Important skill for modern high-priority roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Angular",
+            "importance": "high",
+            "reason": "Important skill for modern high-priority roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Webpack",
+            "importance": "high",
+            "reason": "Important skill for modern high-priority roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Redux",
+            "importance": "medium",
+            "reason": "Important skill for modern medium-priority roles.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Figma",
+            "importance": "medium",
+            "reason": "Important skill for modern medium-priority roles.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Jest",
+            "importance": "medium",
+            "reason": "Testing skills signal code quality and professionalism.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Storybook",
+            "importance": "low",
+            "reason": "Important skill for modern low-priority roles.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Accessibility",
+            "importance": "low",
+            "reason": "Important skill for modern low-priority roles.",
+            "suggestedPlacement": "Experience"
+          }
+        ],
+        "formattingIssues": [],
+        "optimizedSummary": "Results-driven Software Engineer with 1+ years of experience in React, Typescript, Next.js. Proven track record delivering high-impact features, optimizing system performance, and collaborating in Agile environments. Seeking to leverage expertise in REST APIs and CI/CD pipelines to drive engineering excellence.",
+        "keywordComparison": [
+          {
+            "keyword": "React",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "Vue",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Angular",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Typescript",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "Next.js",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Tailwind",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Webpack",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Css",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Html",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Redux",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Figma",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Jest",
+            "found": false,
+            "importance": "medium"
+          }
+        ],
+        "rating": "Average",
+        "ratingReason": "Score of 58/100 — 6 of 15 keywords found (40% coverage). Significant missing keywords — add cloud and DevOps skills."
+      },
+      "resumeTextSnippet": "John Smith\njohn.smith@email.com | (555) 123-4567 | LinkedIn: linkedin.com/in/johnsmith | GitHub: github.com/johnsmith\n\nPROFESSIONAL SUMMARY\nExperienced Software Engineer with 5+ years building scalable web applications using React, TypeScript, and Node.js. Proven track record of delivering high-quality solutions on time.\n\nWORK EXPERIENCE\n\nSenior Software Engineer — TechCorp Inc. (2021–Present)\n- Led development of customer-facing dashboard serving 50,000+ daily users using React and TypeScript\n- Reduced page load time by 40% through code splitting and lazy loading optimizations\n- Mentored 3 junior engineers and conducted code reviews to maintain high code quality\n- Built and maintained RESTful APIs using Node.js and Express with PostgreSQL\n\nSoftware Engineer — StartupXYZ (2019–2021)\n- Developed new product features from design to deployment in an agile environment\n- Implemented CI/CD pipelines using GitHub Actions, reducing deploy time by 60%\n- Collaborated with design team to implement pixel-perfect, responsive UIs\n\nEDUCATION\nBachelor of Science in Computer Science — State University (2019)\n\nSKILLS\nJavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, PostgreSQL, MongoDB, Git, REST APIs, HTML5, CSS3, Tailwind CSS, Agile/Scrum\n"
+    },
+    {
+      "id": "e8d7fbb5-b641-4120-8750-186f511322be",
+      "fileName": "test-resume.txt",
+      "storedFileName": "0f68ba528b03b09aaca6cb31d9b14ff9",
+      "mimetype": "text/plain",
+      "uploadDate": "2026-04-30T12:48:07.451Z",
+      "atsScore": 58,
+      "status": "completed",
+      "analysis": {
+        "score": 58,
+        "accuracy": 52,
+        "precision": 47,
+        "recall": 39,
+        "f1Score": 43,
+        "categoryScores": {
+          "keywordMatch": 50,
+          "formatting": 74,
+          "workExperience": 59,
+          "skillsAlignment": 54,
+          "summaryBranding": 50,
+          "educationMatch": 70
+        },
+        "keywords": [
+          "React",
+          "Typescript",
+          "Next.js",
+          "Tailwind",
+          "Css",
+          "Html"
+        ],
+        "missing": [
+          "Vue",
+          "Angular",
+          "Webpack",
+          "Redux",
+          "Figma",
+          "Jest",
+          "Storybook",
+          "Accessibility"
+        ],
+        "quickFixes": [
+          "Add these missing keywords to your Skills section: Vue, Angular, Webpack",
+          "Quantify every achievement — add numbers, %, $ to bullet points",
+          "Add a dedicated Skills section listing all technical tools explicitly",
+          "Rewrite your summary using job-title keywords from target JDs",
+          "Use strong action verbs: Led, Architected, Optimized, Delivered, Reduced",
+          "Add GitHub profile link and LinkedIn URL in the contact section"
+        ],
+        "sections": {
+          "contact": {
+            "score": 72,
+            "feedback": "Add LinkedIn URL and GitHub profile link for completeness."
+          },
+          "experience": {
+            "score": 58,
+            "feedback": "Quantify achievements — add team size, revenue impact, performance gains."
+          },
+          "education": {
+            "score": 68,
+            "feedback": "Education section is adequate; add graduation year if missing."
+          },
+          "skills": {
+            "score": 50,
+            "feedback": "Add missing skills: vue, angular, webpack."
+          },
+          "formatting": {
+            "score": 66,
+            "feedback": "Avoid tables/columns — use simple bullet points and standard section headings."
+          }
+        },
+        "summary": "ATS Score: 58/100 for Frontend Developer. Found 6 matching keywords from a pool of 15. Precision 47/100 — listed skills are relevant. Recall 39/100 — 9 important Frontend Developer keywords missing. F1 Score 43/100. Priority: add vue, angular, webpack to immediately boost recall.",
+        "detectedRole": "Frontend Developer",
+        "experienceYears": 1,
+        "topStrengths": [
+          "6 recognized keywords found in resume",
+          "Work history follows reverse chronological order",
+          "Education section is complete"
+        ],
+        "missingSkillDetails": [
+          {
+            "skill": "Vue",
+            "importance": "high",
+            "reason": "Important skill for modern high-priority roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Angular",
+            "importance": "high",
+            "reason": "Important skill for modern high-priority roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Webpack",
+            "importance": "high",
+            "reason": "Important skill for modern high-priority roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Redux",
+            "importance": "medium",
+            "reason": "Important skill for modern medium-priority roles.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Figma",
+            "importance": "medium",
+            "reason": "Important skill for modern medium-priority roles.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Jest",
+            "importance": "medium",
+            "reason": "Testing skills signal code quality and professionalism.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Storybook",
+            "importance": "low",
+            "reason": "Important skill for modern low-priority roles.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Accessibility",
+            "importance": "low",
+            "reason": "Important skill for modern low-priority roles.",
+            "suggestedPlacement": "Experience"
+          }
+        ],
+        "formattingIssues": [],
+        "optimizedSummary": "Results-driven Software Engineer with 1+ years of experience in React, Typescript, Next.js. Proven track record delivering high-impact features, optimizing system performance, and collaborating in Agile environments. Seeking to leverage expertise in REST APIs and CI/CD pipelines to drive engineering excellence.",
+        "keywordComparison": [
+          {
+            "keyword": "React",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "Vue",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Angular",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Typescript",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "Next.js",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Tailwind",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Webpack",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Css",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Html",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Redux",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Figma",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Jest",
+            "found": false,
+            "importance": "medium"
+          }
+        ],
+        "rating": "Average",
+        "ratingReason": "Score of 58/100 — 6 of 15 keywords found (40% coverage). Significant missing keywords — add cloud and DevOps skills."
+      },
+      "resumeTextSnippet": "John Smith\njohn.smith@email.com | (555) 123-4567 | LinkedIn: linkedin.com/in/johnsmith | GitHub: github.com/johnsmith\n\nPROFESSIONAL SUMMARY\nExperienced Software Engineer with 5+ years building scalable web applications using React, TypeScript, and Node.js. Proven track record of delivering high-quality solutions on time.\n\nWORK EXPERIENCE\n\nSenior Software Engineer — TechCorp Inc. (2021–Present)\n- Led development of customer-facing dashboard serving 50,000+ daily users using React and TypeScript\n- Reduced page load time by 40% through code splitting and lazy loading optimizations\n- Mentored 3 junior engineers and conducted code reviews to maintain high code quality\n- Built and maintained RESTful APIs using Node.js and Express with PostgreSQL\n\nSoftware Engineer — StartupXYZ (2019–2021)\n- Developed new product features from design to deployment in an agile environment\n- Implemented CI/CD pipelines using GitHub Actions, reducing deploy time by 60%\n- Collaborated with design team to implement pixel-perfect, responsive UIs\n\nEDUCATION\nBachelor of Science in Computer Science — State University (2019)\n\nSKILLS\nJavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, PostgreSQL, MongoDB, Git, REST APIs, HTML5, CSS3, Tailwind CSS, Agile/Scrum\n"
+    },
+    {
+      "id": "1f6c2a9a-8c54-4f7d-a8a8-dd9dda8010b8",
+      "fileName": "Assessment - Viewer _ Infosys Springboard 3.pdf",
+      "storedFileName": "69ee36c91e9aaa8447907fac6b41268c",
+      "mimetype": "application/pdf",
+      "uploadDate": "2026-04-30T12:27:08.051Z",
+      "atsScore": 33,
+      "status": "completed",
+      "analysis": {
+        "score": 33,
+        "accuracy": 23,
+        "precision": 13,
+        "recall": 8,
+        "f1Score": 10,
+        "categoryScores": {
+          "keywordMatch": 14,
+          "formatting": 56,
+          "workExperience": 42,
+          "skillsAlignment": 38,
+          "summaryBranding": 36,
+          "educationMatch": 52
+        },
+        "keywords": [
+          "Html",
+          "Spring",
+          "Power Bi"
+        ],
+        "missing": [
+          "React",
+          "React.js",
+          "Vue",
+          "Angular",
+          "Next.js",
+          "Typescript",
+          "Javascript",
+          "Css"
+        ],
+        "quickFixes": [
+          "Add these missing keywords to your Skills section: React, React.js, Vue",
+          "Quantify every achievement — add numbers, %, $ to bullet points",
+          "Add a dedicated Skills section listing all technical tools explicitly",
+          "Rewrite your summary using job-title keywords from target JDs",
+          "Use strong action verbs: Led, Architected, Optimized, Delivered, Reduced",
+          "Add GitHub profile link and LinkedIn URL in the contact section"
+        ],
+        "sections": {
+          "contact": {
+            "score": 47,
+            "feedback": "Add LinkedIn URL and GitHub profile link for completeness."
+          },
+          "experience": {
+            "score": 33,
+            "feedback": "Quantify achievements — add team size, revenue impact, performance gains."
+          },
+          "education": {
+            "score": 43,
+            "feedback": "Education section is adequate; add graduation year if missing."
+          },
+          "skills": {
+            "score": 30,
+            "feedback": "Add missing skills: react, react.js, vue."
+          },
+          "formatting": {
+            "score": 41,
+            "feedback": "Avoid tables/columns — use simple bullet points and standard section headings."
+          }
+        },
+        "summary": "ATS Score: 33/100. Found 3 matching keywords from a pool of 72. Precision 13/100 — listed skills are relevant. Recall 8/100 — 10 important industry keywords missing. F1 Score 10/100. Priority: add react, react.js, vue to immediately boost recall and overall score.",
+        "detectedRole": "Software Engineer",
+        "experienceYears": 1,
+        "topStrengths": [
+          "Core skills present",
+          "Work history follows reverse chronological order",
+          "Education section is complete"
+        ],
+        "missingSkillDetails": [
+          {
+            "skill": "React",
+            "importance": "high",
+            "reason": "Important skill for modern high-priority roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "React.js",
+            "importance": "high",
+            "reason": "Important skill for modern high-priority roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Vue",
+            "importance": "high",
+            "reason": "Important skill for modern high-priority roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Angular",
+            "importance": "medium",
+            "reason": "Important skill for modern medium-priority roles.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Next.js",
+            "importance": "medium",
+            "reason": "Important skill for modern medium-priority roles.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Typescript",
+            "importance": "medium",
+            "reason": "Strongly typed JavaScript is now industry standard.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Javascript",
+            "importance": "low",
+            "reason": "Important skill for modern low-priority roles.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Css",
+            "importance": "low",
+            "reason": "Important skill for modern low-priority roles.",
+            "suggestedPlacement": "Experience"
+          }
+        ],
+        "formattingIssues": [],
+        "optimizedSummary": "Results-driven Software Engineer with 1+ years of experience in Html, Spring, Power bi. Proven track record delivering high-impact features, optimizing system performance, and collaborating in Agile environments. Seeking to leverage expertise in REST APIs and CI/CD pipelines to drive engineering excellence.",
+        "keywordComparison": [
+          {
+            "keyword": "React",
+            "found": false,
+            "importance": "high"
+          },
+          {
+            "keyword": "React.js",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Vue",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Angular",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Next.js",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Typescript",
+            "found": false,
+            "importance": "high"
+          },
+          {
+            "keyword": "Javascript",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Html",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Css",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Tailwind",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Redux",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Webpack",
+            "found": false,
+            "importance": "medium"
+          }
+        ],
+        "rating": "Poor",
+        "ratingReason": "Score of 33/100 — 3 of 72 keywords found (4% coverage). Major gaps in keywords, formatting, and content — consider a rewrite."
+      },
+      "resumeTextSnippet": "Power BI for Business Professionals  Congratulations  You have completed the assessment  Email :   infosysheadstart_7c5a779c-0b66-4284-88b7-e93295fda4ab@iihtonwingspan.com  Total Duration:   30m 00s   Time Utilised:   17m 32s   Average Time Per Question:   37s   Assessment Attempts:   1/99  Qualified  34.00 / 56  Total Score Secured  Question Attempted   28   /   28  17   11  Correct Answer   Partially Correct Answer   Incorrect Answer   Skipped   Self Review   Unread  Beginner Questions  28 / 28   Attempted   34.00 / 56   Your Score  Intermediate Questions  0 / 0   Attempted   0.00 / 0   Your Score  Advanced Questions  0 / 0   Attempted   0.00 / 0   Your Score  Section Based Score  R Visualizatio…   6.00   /   8   Installing Pow…   6.00   /   14   Diving Deeper…   12.00   /   14   Data Visualiza… 2.00   /   4   Data Done Rig…   6.00   /   10  Assembling th… 2.00   /   6  Skill Based Score  Power BI 34.00   /   56  Note: Do not start the same assessment here if multiple attempts are allowed. Close this window and open the next attempt in a new one. Ignore this message if no attempts are available.  support@techademyone.com   Privacy Policy   All Rights Reserved by Techademy Learning Solutions Private Limited  60.71%  75%   42%   85%   50%   60%  33%  60%  FeedBack  4/29/26, 5:29 PM   Assessment Engine  https://infyspringboard.onwingspan.com/web/en/viewer/html/lex_auth_01329487282985369636365_shared?collectionId=lex_auth_01329487630381056036366_shared&collectionType=Course   1/1"
+    },
+    {
+      "id": "79ceea8f-d80a-4d1b-8253-27ee2e96291b",
+      "fileName": "test-resume.txt",
+      "storedFileName": "96e8ff3dc9a5fd21fa77b7382076fb91",
+      "mimetype": "text/plain",
+      "uploadDate": "2026-04-30T12:23:53.898Z",
+      "atsScore": 50,
+      "status": "completed",
+      "analysis": {
+        "score": 50,
+        "accuracy": 43,
+        "precision": 37,
+        "recall": 29,
+        "f1Score": 33,
+        "categoryScores": {
+          "keywordMatch": 39,
+          "formatting": 68,
+          "workExperience": 53,
+          "skillsAlignment": 49,
+          "summaryBranding": 45,
+          "educationMatch": 64
+        },
+        "keywords": [
+          "React",
+          "React.js",
+          "Next.js",
+          "Typescript",
+          "Javascript",
+          "Html",
+          "Css",
+          "Tailwind",
+          "Node.js",
+          "Express",
+          "Java",
+          "Go"
+        ],
+        "missing": [
+          "Vue",
+          "Angular",
+          "Redux",
+          "Webpack",
+          "Python",
+          "Django",
+          "Fastapi",
+          "Spring"
+        ],
+        "quickFixes": [
+          "Add these missing keywords to your Skills section: Vue, Angular, Redux",
+          "Quantify every achievement — add numbers, %, $ to bullet points",
+          "Add a dedicated Skills section listing all technical tools explicitly",
+          "Rewrite your summary using job-title keywords from target JDs",
+          "Use strong action verbs: Led, Architected, Optimized, Delivered, Reduced",
+          "Add GitHub profile link and LinkedIn URL in the contact section"
+        ],
+        "sections": {
+          "contact": {
+            "score": 64,
+            "feedback": "Add LinkedIn URL and GitHub profile link for completeness."
+          },
+          "experience": {
+            "score": 50,
+            "feedback": "Quantify achievements — add team size, revenue impact, performance gains."
+          },
+          "education": {
+            "score": 60,
+            "feedback": "Education section is adequate; add graduation year if missing."
+          },
+          "skills": {
+            "score": 42,
+            "feedback": "Add missing skills: vue, angular, redux."
+          },
+          "formatting": {
+            "score": 58,
+            "feedback": "Avoid tables/columns — use simple bullet points and standard section headings."
+          }
+        },
+        "summary": "ATS Score: 50/100. Found 21 matching keywords from a pool of 72. Precision 37/100 — listed skills are relevant. Recall 29/100 — 10 important industry keywords missing. F1 Score 33/100. Priority: add vue, angular, redux to immediately boost recall and overall score.",
+        "detectedRole": "Software Engineer",
+        "experienceYears": 1,
+        "topStrengths": [
+          "21 recognized keywords found in resume",
+          "Work history follows reverse chronological order",
+          "Education section is complete"
+        ],
+        "missingSkillDetails": [
+          {
+            "skill": "Vue",
+            "importance": "high",
+            "reason": "Important skill for modern high-priority roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Angular",
+            "importance": "high",
+            "reason": "Important skill for modern high-priority roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Redux",
+            "importance": "high",
+            "reason": "Important skill for modern high-priority roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Webpack",
+            "importance": "medium",
+            "reason": "Important skill for modern medium-priority roles.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Python",
+            "importance": "medium",
+            "reason": "Versatile language used across backend, ML, and scripting.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Django",
+            "importance": "medium",
+            "reason": "Important skill for modern medium-priority roles.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Fastapi",
+            "importance": "low",
+            "reason": "Important skill for modern low-priority roles.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Spring",
+            "importance": "low",
+            "reason": "Important skill for modern low-priority roles.",
+            "suggestedPlacement": "Experience"
+          }
+        ],
+        "formattingIssues": [],
+        "optimizedSummary": "Results-driven Software Engineer with 1+ years of experience in React, React.js, Next.js. Proven track record delivering high-impact features, optimizing system performance, and collaborating in Agile environments. Seeking to leverage expertise in REST APIs and CI/CD pipelines to drive engineering excellence.",
+        "keywordComparison": [
+          {
+            "keyword": "React",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "React.js",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Vue",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Angular",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Next.js",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Typescript",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "Javascript",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Html",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Css",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Tailwind",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Redux",
+            "found": false,
+            "importance": "medium"
+          },
+          {
+            "keyword": "Webpack",
+            "found": false,
+            "importance": "medium"
+          }
+        ],
+        "rating": "Average",
+        "ratingReason": "Score of 50/100 — 21 of 72 keywords found (29% coverage). Significant missing keywords — add cloud and DevOps skills."
+      },
+      "resumeTextSnippet": "John Smith\njohn.smith@email.com | (555) 123-4567 | LinkedIn: linkedin.com/in/johnsmith | GitHub: github.com/johnsmith\n\nPROFESSIONAL SUMMARY\nExperienced Software Engineer with 5+ years building scalable web applications using React, TypeScript, and Node.js. Proven track record of delivering high-quality solutions on time.\n\nWORK EXPERIENCE\n\nSenior Software Engineer — TechCorp Inc. (2021–Present)\n- Led development of customer-facing dashboard serving 50,000+ daily users using React and TypeScript\n- Reduced page load time by 40% through code splitting and lazy loading optimizations\n- Mentored 3 junior engineers and conducted code reviews to maintain high code quality\n- Built and maintained RESTful APIs using Node.js and Express with PostgreSQL\n\nSoftware Engineer — StartupXYZ (2019–2021)\n- Developed new product features from design to deployment in an agile environment\n- Implemented CI/CD pipelines using GitHub Actions, reducing deploy time by 60%\n- Collaborated with design team to implement pixel-perfect, responsive UIs\n\nEDUCATION\nBachelor of Science in Computer Science — State University (2019)\n\nSKILLS\nJavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, PostgreSQL, MongoDB, Git, REST APIs, HTML5, CSS3, Tailwind CSS, Agile/Scrum\n"
+    },
+    {
+      "id": "5187b7e9-281a-40cf-bca1-409625e4f6b0",
+      "fileName": "test-resume.txt",
+      "storedFileName": "ecbea73aa365d895846e42e0db2c1c52",
+      "mimetype": "text/plain",
+      "uploadDate": "2026-04-30T12:20:46.085Z",
+      "atsScore": 53,
+      "status": "completed",
+      "analysis": {
+        "score": 53,
+        "accuracy": 52,
+        "precision": 53,
+        "recall": 48,
+        "f1Score": 50,
+        "categoryScores": {
+          "keywordMatch": 53,
+          "formatting": 62,
+          "workExperience": 49,
+          "skillsAlignment": 44,
+          "summaryBranding": 41,
+          "educationMatch": 64
+        },
+        "keywords": [
+          "JavaScript",
+          "React",
+          "Node.js",
+          "TypeScript",
+          "CSS",
+          "HTML",
+          "Git",
+          "REST API",
+          "Agile",
+          "PostgreSQL"
+        ],
+        "missing": [
+          "Docker",
+          "AWS",
+          "CI/CD",
+          "Kubernetes",
+          "GraphQL",
+          "Jest/Cypress",
+          "Terraform",
+          "Redis"
+        ],
+        "quickFixes": [
+          "Quantify every achievement — add numbers, %, $ to bullet points",
+          "Add a dedicated Skills section listing all technical tools explicitly",
+          "Include Docker & AWS in your skills (top missing keywords for most tech roles)",
+          "Rewrite your summary using job-title keywords from target JDs",
+          "Use strong action verbs: Led, Architected, Optimized, Delivered, Reduced",
+          "Add GitHub profile link and LinkedIn URL in the contact section"
+        ],
+        "sections": {
+          "contact": {
+            "score": 67,
+            "feedback": "Add LinkedIn URL and GitHub profile link for completeness."
+          },
+          "experience": {
+            "score": 53,
+            "feedback": "Quantify achievements — add team size, revenue impact, performance gains."
+          },
+          "education": {
+            "score": 63,
+            "feedback": "Education section is adequate; add graduation year if missing."
+          },
+          "skills": {
+            "score": 43,
+            "feedback": "Add a dedicated Skills section. List Docker, AWS, CI/CD, Kubernetes explicitly."
+          },
+          "formatting": {
+            "score": 61,
+            "feedback": "Avoid tables/columns — use simple bullet points and standard section headings."
+          }
+        },
+        "summary": "ATS Score: 53/100. Precision 53/100 — most listed skills are relevant. Recall 48/100 — key industry keywords are missing. F1 Score 50/100 — overall keyword effectiveness. Priority: add Docker, AWS, and CI/CD to immediately boost recall and overall score.",
+        "detectedRole": "Software Engineer",
+        "experienceYears": 3,
+        "topStrengths": [
+          "Core technical skills are present",
+          "Work history follows reverse chronological order",
+          "Education section is complete"
+        ],
+        "missingSkillDetails": [
+          {
+            "skill": "Docker",
+            "importance": "high",
+            "reason": "Expected in 80%+ of software engineering JDs.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "AWS",
+            "importance": "high",
+            "reason": "Cloud platform experience required at most companies.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "CI/CD",
+            "importance": "high",
+            "reason": "DevOps practices increasingly required for all devs.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Kubernetes",
+            "importance": "medium",
+            "reason": "Valued for backend and senior-level roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "GraphQL",
+            "importance": "medium",
+            "reason": "Common in modern full-stack job descriptions.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Jest/Cypress",
+            "importance": "medium",
+            "reason": "Testing skills signal code quality and professionalism.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Terraform",
+            "importance": "low",
+            "reason": "Infrastructure-as-code valued for DevOps-adjacent roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Redis",
+            "importance": "low",
+            "reason": "Caching knowledge is a differentiator for backend roles.",
+            "suggestedPlacement": "Skills"
+          }
+        ],
+        "formattingIssues": [],
+        "optimizedSummary": "Results-driven Software Engineer with 1+ years of experience building scalable, cloud-native web applications using React, TypeScript, and Node.js. Proven track record delivering high-impact features, optimizing system performance, and collaborating in Agile environments. Seeking to leverage expertise in REST APIs, PostgreSQL, and CI/CD pipelines to drive engineering excellence.",
+        "keywordComparison": [
+          {
+            "keyword": "React",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "TypeScript",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "Node.js",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "Docker",
+            "found": false,
+            "importance": "high"
+          },
+          {
+            "keyword": "AWS",
+            "found": false,
+            "importance": "high"
+          },
+          {
+            "keyword": "CI/CD",
+            "found": false,
+            "importance": "high"
+          },
+          {
+            "keyword": "Git",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "GraphQL",
+            "found": false,
+            "importance": "medium"
+          }
+        ],
+        "rating": "Average",
+        "ratingReason": "Score of 53/100 — significant missing keywords and improvements needed."
+      },
+      "resumeTextSnippet": "John Smith\njohn.smith@email.com | (555) 123-4567 | LinkedIn: linkedin.com/in/johnsmith | GitHub: github.com/johnsmith\n\nPROFESSIONAL SUMMARY\nExperienced Software Engineer with 5+ years building scalable web applications using React, TypeScript, and Node.js. Proven track record of delivering high-quality solutions on time.\n\nWORK EXPERIENCE\n\nSenior Software Engineer — TechCorp Inc. (2021–Present)\n- Led development of customer-facing dashboard serving 50,000+ daily users using React and TypeScript\n- Reduced page load time by 40% through code splitting and lazy loading optimizations\n- Mentored 3 junior engineers and conducted code reviews to maintain high code quality\n- Built and maintained RESTful APIs using Node.js and Express with PostgreSQL\n\nSoftware Engineer — StartupXYZ (2019–2021)\n- Developed new product features from design to deployment in an agile environment\n- Implemented CI/CD pipelines using GitHub Actions, reducing deploy time by 60%\n- Collaborated with design team to implement pixel-perfect, responsive UIs\n\nEDUCATION\nBachelor of Science in Computer Science — State University (2019)\n\nSKILLS\nJavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, PostgreSQL, MongoDB, Git, REST APIs, HTML5, CSS3, Tailwind CSS, Agile/Scrum\n"
+    },
+    {
+      "id": "40447aec-1608-4f57-b40a-46905d881ab7",
+      "fileName": "Assessment - Viewer _ Infosys Springboard 2.pdf",
+      "storedFileName": "40e0ade2d2cd388d53f9fc1629ea3f4d",
+      "mimetype": "application/pdf",
+      "uploadDate": "2026-04-30T12:06:12.491Z",
+      "atsScore": 51,
+      "status": "completed",
+      "analysis": {
+        "score": 51,
+        "accuracy": 50,
+        "precision": 51,
+        "recall": 47,
+        "f1Score": 49,
+        "categoryScores": {
+          "keywordMatch": 51,
+          "formatting": 60,
+          "workExperience": 48,
+          "skillsAlignment": 42,
+          "summaryBranding": 40,
+          "educationMatch": 62
+        },
+        "keywords": [
+          "JavaScript",
+          "React",
+          "Node.js",
+          "TypeScript",
+          "CSS",
+          "HTML",
+          "Git",
+          "REST API",
+          "Agile",
+          "PostgreSQL"
+        ],
+        "missing": [
+          "Docker",
+          "AWS",
+          "CI/CD",
+          "Kubernetes",
+          "GraphQL",
+          "Jest/Cypress",
+          "Terraform",
+          "Redis"
+        ],
+        "quickFixes": [
+          "Quantify every achievement — add numbers, %, $ to bullet points",
+          "Add a dedicated Skills section listing all technical tools explicitly",
+          "Include Docker & AWS in your skills (top missing keywords for most tech roles)",
+          "Rewrite your summary using job-title keywords from target JDs",
+          "Use strong action verbs: Led, Architected, Optimized, Delivered, Reduced",
+          "Add GitHub profile link and LinkedIn URL in the contact section"
+        ],
+        "sections": {
+          "contact": {
+            "score": 65,
+            "feedback": "Add LinkedIn URL and GitHub profile link for completeness."
+          },
+          "experience": {
+            "score": 51,
+            "feedback": "Quantify achievements — add team size, revenue impact, performance gains."
+          },
+          "education": {
+            "score": 61,
+            "feedback": "Education section is adequate; add graduation year if missing."
+          },
+          "skills": {
+            "score": 41,
+            "feedback": "Add a dedicated Skills section. List Docker, AWS, CI/CD, Kubernetes explicitly."
+          },
+          "formatting": {
+            "score": 59,
+            "feedback": "Avoid tables/columns — use simple bullet points and standard section headings."
+          }
+        },
+        "summary": "ATS Score: 51/100. Precision 51/100 — most listed skills are relevant. Recall 47/100 — key industry keywords are missing. F1 Score 49/100 — overall keyword effectiveness. Priority: add Docker, AWS, and CI/CD to immediately boost recall and overall score.",
+        "detectedRole": "Software Engineer",
+        "experienceYears": 3,
+        "topStrengths": [
+          "Core technical skills are present",
+          "Work history follows reverse chronological order",
+          "Education section is complete"
+        ],
+        "missingSkillDetails": [
+          {
+            "skill": "Docker",
+            "importance": "high",
+            "reason": "Expected in 80%+ of software engineering JDs.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "AWS",
+            "importance": "high",
+            "reason": "Cloud platform experience required at most companies.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "CI/CD",
+            "importance": "high",
+            "reason": "DevOps practices increasingly required for all devs.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Kubernetes",
+            "importance": "medium",
+            "reason": "Valued for backend and senior-level roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "GraphQL",
+            "importance": "medium",
+            "reason": "Common in modern full-stack job descriptions.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Jest/Cypress",
+            "importance": "medium",
+            "reason": "Testing skills signal code quality and professionalism.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Terraform",
+            "importance": "low",
+            "reason": "Infrastructure-as-code valued for DevOps-adjacent roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Redis",
+            "importance": "low",
+            "reason": "Caching knowledge is a differentiator for backend roles.",
+            "suggestedPlacement": "Skills"
+          }
+        ],
+        "formattingIssues": [],
+        "optimizedSummary": "Results-driven Software Engineer with 1+ years of experience building scalable, cloud-native web applications using React, TypeScript, and Node.js. Proven track record delivering high-impact features, optimizing system performance, and collaborating in Agile environments. Seeking to leverage expertise in REST APIs, PostgreSQL, and CI/CD pipelines to drive engineering excellence.",
+        "keywordComparison": [
+          {
+            "keyword": "React",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "TypeScript",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "Node.js",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "Docker",
+            "found": false,
+            "importance": "high"
+          },
+          {
+            "keyword": "AWS",
+            "found": false,
+            "importance": "high"
+          },
+          {
+            "keyword": "CI/CD",
+            "found": false,
+            "importance": "high"
+          },
+          {
+            "keyword": "Git",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "GraphQL",
+            "found": false,
+            "importance": "medium"
+          }
+        ],
+        "rating": "Average",
+        "ratingReason": "Score of 51/100 — significant missing keywords and improvements needed."
+      },
+      "resumeTextSnippet": "[Could not extract text from: Assessment - Viewer _ Infosys Springboard 2.pdf]"
+    },
+    {
+      "id": "7704b667-59f9-42f4-ab9f-d2e8324e911a",
+      "fileName": "test-resume.txt",
+      "storedFileName": "881525f0e0bdaf2ad5751f073493e264",
+      "mimetype": "text/plain",
+      "uploadDate": "2026-04-30T12:05:29.537Z",
+      "atsScore": 53,
+      "status": "completed",
+      "analysis": {
+        "score": 53,
+        "accuracy": 52,
+        "precision": 53,
+        "recall": 48,
+        "f1Score": 50,
+        "categoryScores": {
+          "keywordMatch": 53,
+          "formatting": 62,
+          "workExperience": 49,
+          "skillsAlignment": 44,
+          "summaryBranding": 41,
+          "educationMatch": 64
+        },
+        "keywords": [
+          "JavaScript",
+          "React",
+          "Node.js",
+          "TypeScript",
+          "CSS",
+          "HTML",
+          "Git",
+          "REST API",
+          "Agile",
+          "PostgreSQL"
+        ],
+        "missing": [
+          "Docker",
+          "AWS",
+          "CI/CD",
+          "Kubernetes",
+          "GraphQL",
+          "Jest/Cypress",
+          "Terraform",
+          "Redis"
+        ],
+        "quickFixes": [
+          "Quantify every achievement — add numbers, %, $ to bullet points",
+          "Add a dedicated Skills section listing all technical tools explicitly",
+          "Include Docker & AWS in your skills (top missing keywords for most tech roles)",
+          "Rewrite your summary using job-title keywords from target JDs",
+          "Use strong action verbs: Led, Architected, Optimized, Delivered, Reduced",
+          "Add GitHub profile link and LinkedIn URL in the contact section"
+        ],
+        "sections": {
+          "contact": {
+            "score": 67,
+            "feedback": "Add LinkedIn URL and GitHub profile link for completeness."
+          },
+          "experience": {
+            "score": 53,
+            "feedback": "Quantify achievements — add team size, revenue impact, performance gains."
+          },
+          "education": {
+            "score": 63,
+            "feedback": "Education section is adequate; add graduation year if missing."
+          },
+          "skills": {
+            "score": 43,
+            "feedback": "Add a dedicated Skills section. List Docker, AWS, CI/CD, Kubernetes explicitly."
+          },
+          "formatting": {
+            "score": 61,
+            "feedback": "Avoid tables/columns — use simple bullet points and standard section headings."
+          }
+        },
+        "summary": "ATS Score: 53/100. Precision 53/100 — most listed skills are relevant. Recall 48/100 — key industry keywords are missing. F1 Score 50/100 — overall keyword effectiveness. Priority: add Docker, AWS, and CI/CD to immediately boost recall and overall score.",
+        "detectedRole": "Software Engineer",
+        "experienceYears": 3,
+        "topStrengths": [
+          "Core technical skills are present",
+          "Work history follows reverse chronological order",
+          "Education section is complete"
+        ],
+        "missingSkillDetails": [
+          {
+            "skill": "Docker",
+            "importance": "high",
+            "reason": "Expected in 80%+ of software engineering JDs.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "AWS",
+            "importance": "high",
+            "reason": "Cloud platform experience required at most companies.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "CI/CD",
+            "importance": "high",
+            "reason": "DevOps practices increasingly required for all devs.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Kubernetes",
+            "importance": "medium",
+            "reason": "Valued for backend and senior-level roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "GraphQL",
+            "importance": "medium",
+            "reason": "Common in modern full-stack job descriptions.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Jest/Cypress",
+            "importance": "medium",
+            "reason": "Testing skills signal code quality and professionalism.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Terraform",
+            "importance": "low",
+            "reason": "Infrastructure-as-code valued for DevOps-adjacent roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Redis",
+            "importance": "low",
+            "reason": "Caching knowledge is a differentiator for backend roles.",
+            "suggestedPlacement": "Skills"
+          }
+        ],
+        "formattingIssues": [],
+        "optimizedSummary": "Results-driven Software Engineer with 1+ years of experience building scalable, cloud-native web applications using React, TypeScript, and Node.js. Proven track record delivering high-impact features, optimizing system performance, and collaborating in Agile environments. Seeking to leverage expertise in REST APIs, PostgreSQL, and CI/CD pipelines to drive engineering excellence.",
+        "keywordComparison": [
+          {
+            "keyword": "React",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "TypeScript",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "Node.js",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "Docker",
+            "found": false,
+            "importance": "high"
+          },
+          {
+            "keyword": "AWS",
+            "found": false,
+            "importance": "high"
+          },
+          {
+            "keyword": "CI/CD",
+            "found": false,
+            "importance": "high"
+          },
+          {
+            "keyword": "Git",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "GraphQL",
+            "found": false,
+            "importance": "medium"
+          }
+        ],
+        "rating": "Average",
+        "ratingReason": "Score of 53/100 — significant missing keywords and improvements needed."
+      },
+      "resumeTextSnippet": "John Smith\njohn.smith@email.com | (555) 123-4567 | LinkedIn: linkedin.com/in/johnsmith | GitHub: github.com/johnsmith\n\nPROFESSIONAL SUMMARY\nExperienced Software Engineer with 5+ years building scalable web applications using React, TypeScript, and Node.js. Proven track record of delivering high-quality solutions on time.\n\nWORK EXPERIENCE\n\nSenior Software Engineer — TechCorp Inc. (2021–Present)\n- Led development of customer-facing dashboard serving 50,000+ daily users using React and TypeScript\n- Reduced page load time by 40% through code splitting and lazy loading optimizations\n- Mentored 3 junior engineers and conducted code reviews to maintain high code quality\n- Built and maintained RESTful APIs using Node.js and Express with PostgreSQL\n\nSoftware Engineer — StartupXYZ (2019–2021)\n- Developed new product features from design to deployment in an agile environment\n- Implemented CI/CD pipelines using GitHub Actions, reducing deploy time by 60%\n- Collaborated with design team to implement pixel-perfect, responsive UIs\n\nEDUCATION\nBachelor of Science in Computer Science — State University (2019)\n\nSKILLS\nJavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, PostgreSQL, MongoDB, Git, REST APIs, HTML5, CSS3, Tailwind CSS, Agile/Scrum\n"
+    },
+    {
+      "id": "8257d603-a4cc-4f61-80ea-9ddea8df03a1",
+      "fileName": "Assessment - Viewer _ Infosys Springboard 4.pdf",
+      "storedFileName": "cd60c7f69f6a3f33ecb712612d9c2b5d",
+      "mimetype": "application/pdf",
+      "uploadDate": "2026-04-30T12:03:34.526Z",
+      "atsScore": 51,
+      "status": "completed",
+      "analysis": {
+        "score": 51,
+        "accuracy": 50,
+        "precision": 51,
+        "recall": 47,
+        "f1Score": 49,
+        "categoryScores": {
+          "keywordMatch": 51,
+          "formatting": 60,
+          "workExperience": 48,
+          "skillsAlignment": 42,
+          "summaryBranding": 40,
+          "educationMatch": 62
+        },
+        "keywords": [
+          "JavaScript",
+          "React",
+          "Node.js",
+          "TypeScript",
+          "CSS",
+          "HTML",
+          "Git",
+          "REST API",
+          "Agile",
+          "PostgreSQL"
+        ],
+        "missing": [
+          "Docker",
+          "AWS",
+          "CI/CD",
+          "Kubernetes",
+          "GraphQL",
+          "Jest/Cypress",
+          "Terraform",
+          "Redis"
+        ],
+        "quickFixes": [
+          "Quantify every achievement — add numbers, %, $ to bullet points",
+          "Add a dedicated Skills section listing all technical tools explicitly",
+          "Include Docker & AWS in your skills (top missing keywords for most tech roles)",
+          "Rewrite your summary using job-title keywords from target JDs",
+          "Use strong action verbs: Led, Architected, Optimized, Delivered, Reduced",
+          "Add GitHub profile link and LinkedIn URL in the contact section"
+        ],
+        "sections": {
+          "contact": {
+            "score": 65,
+            "feedback": "Add LinkedIn URL and GitHub profile link for completeness."
+          },
+          "experience": {
+            "score": 51,
+            "feedback": "Quantify achievements — add team size, revenue impact, performance gains."
+          },
+          "education": {
+            "score": 61,
+            "feedback": "Education section is adequate; add graduation year if missing."
+          },
+          "skills": {
+            "score": 41,
+            "feedback": "Add a dedicated Skills section. List Docker, AWS, CI/CD, Kubernetes explicitly."
+          },
+          "formatting": {
+            "score": 59,
+            "feedback": "Avoid tables/columns — use simple bullet points and standard section headings."
+          }
+        },
+        "summary": "ATS Score: 51/100. Precision 51/100 — most listed skills are relevant. Recall 47/100 — key industry keywords are missing. F1 Score 49/100 — overall keyword effectiveness. Priority: add Docker, AWS, and CI/CD to immediately boost recall and overall score.",
+        "detectedRole": "Software Engineer",
+        "experienceYears": 3,
+        "topStrengths": [
+          "Core technical skills are present",
+          "Work history follows reverse chronological order",
+          "Education section is complete"
+        ],
+        "missingSkillDetails": [
+          {
+            "skill": "Docker",
+            "importance": "high",
+            "reason": "Expected in 80%+ of software engineering JDs.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "AWS",
+            "importance": "high",
+            "reason": "Cloud platform experience required at most companies.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "CI/CD",
+            "importance": "high",
+            "reason": "DevOps practices increasingly required for all devs.",
+            "suggestedPlacement": "Experience"
+          },
+          {
+            "skill": "Kubernetes",
+            "importance": "medium",
+            "reason": "Valued for backend and senior-level roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "GraphQL",
+            "importance": "medium",
+            "reason": "Common in modern full-stack job descriptions.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Jest/Cypress",
+            "importance": "medium",
+            "reason": "Testing skills signal code quality and professionalism.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Terraform",
+            "importance": "low",
+            "reason": "Infrastructure-as-code valued for DevOps-adjacent roles.",
+            "suggestedPlacement": "Skills"
+          },
+          {
+            "skill": "Redis",
+            "importance": "low",
+            "reason": "Caching knowledge is a differentiator for backend roles.",
+            "suggestedPlacement": "Skills"
+          }
+        ],
+        "formattingIssues": [],
+        "optimizedSummary": "Results-driven Software Engineer with 1+ years of experience building scalable, cloud-native web applications using React, TypeScript, and Node.js. Proven track record delivering high-impact features, optimizing system performance, and collaborating in Agile environments. Seeking to leverage expertise in REST APIs, PostgreSQL, and CI/CD pipelines to drive engineering excellence.",
+        "keywordComparison": [
+          {
+            "keyword": "React",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "TypeScript",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "Node.js",
+            "found": true,
+            "importance": "high"
+          },
+          {
+            "keyword": "Docker",
+            "found": false,
+            "importance": "high"
+          },
+          {
+            "keyword": "AWS",
+            "found": false,
+            "importance": "high"
+          },
+          {
+            "keyword": "CI/CD",
+            "found": false,
+            "importance": "high"
+          },
+          {
+            "keyword": "Git",
+            "found": true,
+            "importance": "medium"
+          },
+          {
+            "keyword": "GraphQL",
+            "found": false,
+            "importance": "medium"
+          }
+        ],
+        "rating": "Average",
+        "ratingReason": "Score of 51/100 — significant missing keywords and improvements needed."
+      },
+      "resumeTextSnippet": "[Could not extract text from: Assessment - Viewer _ Infosys Springboard 4.pdf]"
+    },
+    {
+      "id": "c5c5a3dd-faed-4307-b65e-1ebc1bda1ecf",
+      "fileName": "Assessment - Viewer _ Infosys Springboard.pdf",
+      "storedFileName": "3046b4f831611a1652ff5c55cfd1f084",
+      "mimetype": "application/pdf",
+      "uploadDate": "2026-04-29T12:56:57.087Z",
+      "atsScore": 55,
+      "status": "completed",
+      "analysis": {
+        "score": 55,
+        "accuracy": 53,
+        "precision": 52,
+        "recall": 46,
+        "f1Score": 49,
+        "keywords": [
+          "JavaScript",
+          "React",
+          "Node.js",
+          "CSS",
+          "HTML",
+          "TypeScript",
+          "Git",
+          "REST API"
+        ],
+        "missing": [
+          "Docker",
+          "AWS",
+          "CI/CD",
+          "Kubernetes",
+          "GraphQL",
+          "Testing (Jest/Cypress)"
+        ],
+        "quickFixes": [
+          "Add measurable achievements with numbers and percentages to each role",
+          "Include a professional summary section at the top",
+          "Add relevant technical certifications (AWS, Google Cloud, etc.)",
+          "Increase keyword density — add missing skills to your skills section",
+          "Use strong action verbs (Led, Architected, Optimized, Delivered)",
+          "Quantify your impact: team size, revenue, performance improvements"
+        ],
+        "sections": {
+          "contact": {
+            "score": 67,
+            "feedback": "Contact info is present but consider adding LinkedIn and GitHub profile links."
+          },
+          "experience": {
+            "score": 55,
+            "feedback": "Work experience needs more quantified results and stronger action verbs."
+          },
+          "education": {
+            "score": 63,
+            "feedback": "Education section is present and adequately structured."
+          },
+          "skills": {
+            "score": 47,
+            "feedback": "Skills section needs more industry-relevant keywords and modern tools."
+          },
+          "formatting": {
+            "score": 60,
+            "feedback": "Formatting is mostly clean — ensure consistent bullet points and spacing."
+          }
+        },
+        "summary": "Your resume scored 55/100 on ATS compatibility. The precision score of 52/100 indicates that most skills listed are relevant, while the recall score of 46/100 shows there are important industry keywords missing. Focus on adding missing critical skills and quantifying your achievements to significantly boost your score.",
+        "detectedRole": "Software Engineer",
+        "experienceYears": 3,
+        "topStrengths": [
+          "Technical skills are clearly listed",
+          "Work history is chronological",
+          "Education section is complete"
+        ],
+        "missingSkillDetails": [
+          {
+            "skill": "Docker",
+            "importance": "high",
+            "reason": "Container technology is expected in most modern software engineering roles."
+          },
+          {
+            "skill": "AWS",
+            "importance": "high",
+            "reason": "Cloud platform experience is a top requirement for 70%+ of software roles."
+          },
+          {
+            "skill": "CI/CD",
+            "importance": "high",
+            "reason": "DevOps practices are increasingly required even for individual contributors."
+          },
+          {
+            "skill": "Kubernetes",
+            "importance": "medium",
+            "reason": "Container orchestration is valued for senior and backend-focused roles."
+          },
+          {
+            "skill": "GraphQL",
+            "importance": "medium",
+            "reason": "GraphQL API experience is increasingly common in full-stack job descriptions."
+          },
+          {
+            "skill": "Testing (Jest/Cypress)",
+            "importance": "medium",
+            "reason": "Test-driven development skills demonstrate code quality and professionalism."
+          }
+        ]
+      },
+      "resumeTextSnippet": "[Could not extract text from: Assessment - Viewer _ Infosys Springboard.pdf]"
+    },
+    {
+      "id": "cef57873-7512-487e-9641-e7909f5a683a",
+      "fileName": "test-resume.txt",
+      "storedFileName": "5ae1c8daa2663b4218f3c60765f33ca5",
+      "mimetype": "text/plain",
+      "uploadDate": "2026-04-29T12:52:43.681Z",
+      "atsScore": 58,
+      "status": "completed",
+      "analysis": {
+        "score": 58,
+        "accuracy": 56,
+        "precision": 54,
+        "recall": 56,
+        "f1Score": 55,
+        "keywords": [
+          "JavaScript",
+          "React",
+          "Node.js",
+          "CSS",
+          "HTML",
+          "TypeScript",
+          "Git",
+          "REST API"
+        ],
+        "missing": [
+          "Docker",
+          "AWS",
+          "CI/CD",
+          "Kubernetes",
+          "GraphQL",
+          "Testing (Jest/Cypress)"
+        ],
+        "quickFixes": [
+          "Add measurable achievements with numbers and percentages to each role",
+          "Include a professional summary section at the top",
+          "Add relevant technical certifications (AWS, Google Cloud, etc.)",
+          "Increase keyword density — add missing skills to your skills section",
+          "Use strong action verbs (Led, Architected, Optimized, Delivered)",
+          "Quantify your impact: team size, revenue, performance improvements"
+        ],
+        "sections": {
+          "contact": {
+            "score": 70,
+            "feedback": "Contact info is present but consider adding LinkedIn and GitHub profile links."
+          },
+          "experience": {
+            "score": 58,
+            "feedback": "Work experience needs more quantified results and stronger action verbs."
+          },
+          "education": {
+            "score": 66,
+            "feedback": "Education section is present and adequately structured."
+          },
+          "skills": {
+            "score": 50,
+            "feedback": "Skills section needs more industry-relevant keywords and modern tools."
+          },
+          "formatting": {
+            "score": 63,
+            "feedback": "Formatting is mostly clean — ensure consistent bullet points and spacing."
+          }
+        },
+        "summary": "Your resume scored 58/100 on ATS compatibility. The precision score of 54/100 indicates that most skills listed are relevant, while the recall score of 56/100 shows there are important industry keywords missing. Focus on adding missing critical skills and quantifying your achievements to significantly boost your score.",
+        "detectedRole": "Software Engineer",
+        "experienceYears": 3,
+        "topStrengths": [
+          "Technical skills are clearly listed",
+          "Work history is chronological",
+          "Education section is complete"
+        ],
+        "missingSkillDetails": [
+          {
+            "skill": "Docker",
+            "importance": "high",
+            "reason": "Container technology is expected in most modern software engineering roles."
+          },
+          {
+            "skill": "AWS",
+            "importance": "high",
+            "reason": "Cloud platform experience is a top requirement for 70%+ of software roles."
+          },
+          {
+            "skill": "CI/CD",
+            "importance": "high",
+            "reason": "DevOps practices are increasingly required even for individual contributors."
+          },
+          {
+            "skill": "Kubernetes",
+            "importance": "medium",
+            "reason": "Container orchestration is valued for senior and backend-focused roles."
+          },
+          {
+            "skill": "GraphQL",
+            "importance": "medium",
+            "reason": "GraphQL API experience is increasingly common in full-stack job descriptions."
+          },
+          {
+            "skill": "Testing (Jest/Cypress)",
+            "importance": "medium",
+            "reason": "Test-driven development skills demonstrate code quality and professionalism."
+          }
+        ]
+      },
+      "resumeTextSnippet": "John Smith\njohn.smith@email.com | (555) 123-4567 | LinkedIn: linkedin.com/in/johnsmith | GitHub: github.com/johnsmith\n\nPROFESSIONAL SUMMARY\nExperienced Software Engineer with 5+ years building scalable web applications using React, TypeScript, and Node.js. Proven track record of delivering high-quality solutions on time.\n\nWORK EXPERIENCE\n\nSenior Software Engineer — TechCorp Inc. (2021–Present)\n- Led development of customer-facing dashboard serving 50,000+ daily users using React and TypeScript\n- Reduced page load time by 40% through code splitting and lazy loading optimizations\n- Mentored 3 junior engineers and conducted code reviews to maintain high code quality\n- Built and maintained RESTful APIs using Node.js and Express with PostgreSQL\n\nSoftware Engineer — StartupXYZ (2019–2021)\n- Developed new product features from design to deployment in an agile environment\n- Implemented CI/CD pipelines using GitHub Actions, reducing deploy time by 60%\n- Collaborated with design team to implement pixel-perfect, responsive UIs\n\nEDUCATION\nBachelor of Science in Computer Science — State University (2019)\n\nSKILLS\nJavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, PostgreSQL, MongoDB, Git, REST APIs, HTML5, CSS3, Tailwind CSS, Agile/Scrum\n"
+    },
+    {
+      "id": "044df4fa-df3f-42d6-a893-700af6e19bc5",
+      "fileName": "Mahendra_Varma_Resume.pdf",
+      "uploadDate": "2026-04-26T11:40:24.320Z",
+      "atsScore": 63,
+      "status": "completed"
+    },
+    {
+      "id": "34405f0f-1862-42f2-89a9-9fc251033bd8",
+      "fileName": "Mahendra_Varma_Resume.pdf",
+      "uploadDate": "2026-04-26T11:39:42.323Z",
+      "atsScore": 69,
+      "status": "completed"
+    }
+  ]
+}
